@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "pingvin": {
+      "command": "/media/kshamay/New Volume/mcp/pingvin/.venv/bin/pingvin",
+      "args": [],
+      "env": {
+        "PINGVIN_CONFIG": "/media/kshamay/New Volume/mcp/pingvin/config.yaml"
+      }
+    },
+    "linuxkit": {
+      "command": "/media/kshamay/New Volume/mcp/linuxkit/.venv/bin/linuxkit",
+      "args": [],
+      "env": {
+        "LINUXKIT_CONFIG": "/media/kshamay/New Volume/mcp/linuxkit/config.yaml"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "pingvin": {
+      "type": "local",
+      "command": [
+        "/media/kshamay/New Volume/mcp/pingvin/.venv/bin/pingvin"
+      ],
+      "enabled": true,
+      "environment": {
+        "PINGVIN_CONFIG": "/media/kshamay/New Volume/mcp/pingvin/config.yaml"
+      }
+    },
+    "linuxkit": {
+      "type": "local",
+      "command": [
+        "/media/kshamay/New Volume/mcp/linuxkit/.venv/bin/linuxkit"
+      ],
+      "enabled": true,
+      "environment": {
+        "LINUXKIT_CONFIG": "/media/kshamay/New Volume/mcp/linuxkit/config.yaml"
+      }
+    }
+  }
+}
