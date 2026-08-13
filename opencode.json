@@ -20,6 +20,11 @@
       "environment": {
         "LINUXKIT_CONFIG": "/media/kshamay/New Volume/mcp/linuxkit/config.yaml"
       }
+    },
+    "excalidraw": {
+      "type": "remote",
+      "url": "https://mcp.excalidraw.com",
+      "enabled": true
     }
   }
 }
