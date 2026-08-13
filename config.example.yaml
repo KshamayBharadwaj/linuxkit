@@ -1,0 +1,21 @@
+# LinuxKit path authorization
+allowed_paths:
+  - /home/kshamay
+  - /media/kshamay/New Volume/mcp
+
+blocked_paths:
+  - /
+  - /etc
+  - /usr
+  - /bin
+  - /sbin
+  - /var
+  - /sys
+  - /proc
+  - /dev
+  - /boot
+  - /lib
+  - /lib64
+
+max_tree_depth: 8
+max_list_entries: 500
